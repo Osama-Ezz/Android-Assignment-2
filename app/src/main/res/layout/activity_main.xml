@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/android"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/android"
+            app:layout_constraintBottom_toTopOf="@id/android_button"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/android_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:backgroundTint="@color/blue"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:text="ANDROID COURSE"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toTopOf="@id/ios"
+            app:layout_constraintTop_toBottomOf="@id/android"
+            app:shapeAppearanceOverlay="@style/RoundedCornerButton" />
+
+        <ImageView
+            android:id="@+id/ios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/ios"
+            app:layout_constraintBottom_toTopOf="@id/ios_button"
+            app:layout_constraintTop_toBottomOf="@id/android_button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ios_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:backgroundTint="@color/blue"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:text="IOS COURSE"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toTopOf="@id/fullstack"
+            app:layout_constraintTop_toBottomOf="@id/ios"
+            app:shapeAppearanceOverlay="@style/RoundedCornerButton" />
+
+        <ImageView
+            android:id="@+id/fullstack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/fullstack"
+            app:layout_constraintBottom_toTopOf="@id/fullstack_button"
+            app:layout_constraintTop_toBottomOf="@id/ios_button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/fullstack_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:backgroundTint="@color/blue"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:text="FULLSTACK COURSE"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/fullstack"
+            app:shapeAppearanceOverlay="@style/RoundedCornerButton" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</ScrollView>
